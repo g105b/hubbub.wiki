@@ -1,7 +1,7 @@
 ## Audio examples
 
-- [https://webaudiodemos.appspot.com/AudioRecorder/index.html](Audio Recorder)
-- [https://webrtc.github.io/samples/src/content/peerconnection/audio/](Peer audio connection) 
+- [Audio Recorder](https://webaudiodemos.appspot.com/AudioRecorder/index.html)
+- [Peer audio connection](https://webrtc.github.io/samples/src/content/peerconnection/audio/) 
 
 To acquire and communicate streaming data, WebRTC implements the following APIs:
 
